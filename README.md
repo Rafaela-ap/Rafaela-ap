@@ -1,42 +1,99 @@
-<h2 align="center">Olá! Sejam bem vindos ao meu Github!</h2>
-
 ###
+
+#   Olá! Seja bem-vindo(a) ao meu GitHub!
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rafaela-ap&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=pt-br&hide_border=false" height="150" alt="stats graph"  />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=650&lines=Rafaela+Stefani+Moura;Estudante+de+Tecnologia;Sempre+aprendendo+e+evoluindo!+%F0%9F%9A%80" />
+
+### ✨ Transformando curiosidade em conhecimento e conhecimento em código!
+
 </div>
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
+## 🌷 Sobre mim
+
+Olá! Sou Rafaela, estudante da área de logistica e apaixonada pelo universo da programação.
+
+Atualmente, estou focada em ampliar meus conhecimentos, explorar novas tecnologias e aprimorar minhas habilidades para crescer cada vez mais na área.
+
+Acredito que cada linha de código é uma oportunidade de aprender, evoluir e criar algo novo! 💜
+
+- 📚 Estudando e aprofundando meus conhecimentos em programação.
+- 🐍 Desenvolvendo minhas habilidades em Python.
+- 💻 Explorando novas tecnologias e ferramentas.
+- 🌱 Em constante aprendizado e evolução.
+- 🎯 Buscando novos desafios e oportunidades na tecnologia.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark" />
+
 </div>
 
-###
+---
 
-<div align="left">
-  <a href="https://www.instagram.com/rafa.stefanii?igsh=MXJkdDN0OHpnbXcx" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+
+
+<h2 align="center">📊 Estatísticas do GitHub</h2>
+
+<div align="center">
+
+  <a href="https://github.com/Rafaela-ap">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rafaela-ap&show_icons=true&theme=dracula&hide_border=true"/>
   </a>
-  <a href="https://www.linkedin.com/in/rafaela-stefani-moura?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+
+  <a href="https://github.com/Rafaela-ap">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafaela-ap&layout=compact&theme=dracula&hide_border=true"/>
   </a>
+
 </div>
 
-###
+<br>
 
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com/?user=Rafaela-ap&theme=dracula&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+
+
+---
+
+## 💜 Vamos nos conectar?
+
+<div align="center">
+
+<a href="https://www.instagram.com/rafa.stefanii/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/rafaela-stefani-moura/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌟 "O aprendizado nunca termina quando a vontade de evoluir é maior que o medo de começar."
+
+**Obrigada pela visita! Fique à vontade para explorar meus projetos. 💜**
+
+</div>
+
+
+<div align="center">
 <br clear="both">
 
 <img src="https://raw.githubusercontent.com/Rafaela-ap/Rafaela-ap/output/snake.svg" alt="Snake animation" />
-
-###
-
-<div align="center">
-  <img src="https://count.getloli.com/@:Rafaela-ap?theme=rule34&padding=7&scale=1&align=top&pixelated=1&darkmode=auto"  />
-</div>
 
 ###
